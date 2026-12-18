@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 | PMOS-X Auction</title>
+<meta name="description" content="PMOS-X Auction이 Google 계정 연결 과정에서 접근하는 정보와 그 사용 목적을 안내합니다.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#192e42;font:17px/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}header{background:#102e45;color:white}header div,main,footer{width:min(92%,800px);margin:auto}header div,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}header div{justify-content:space-between;padding:20px 0}header a{color:white;text-decoration:none;font-size:15px}header a:hover,[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#65e4cf}strong{font-size:20px}main{background:white;padding:clamp(20px,5vw,52px);margin-top:32px;border:1px solid #dfe7eb;border-radius:14px}h1,h2{line-height:1.4;margin:0}h1{font-size:clamp(27px,5vw,38px)}h2{font-size:21px;margin-top:30px}p{margin:8px 0 0}h1+p{font-size:19px;color:#36596c;padding-bottom:24px;border-bottom:2px solid #118075}a{color:#075f88}footer{padding:24px 0 40px;font-size:14px;color:#465c6a}code{color:#09665b}
+</style>
+</head>
+<body>
+<header><div><strong>PMOS-X Auction</strong><nav aria-label="주 메뉴"><a href="index.html">앱 소개</a><a href="privacy.html" aria-current="page">개인정보처리방침</a><a href="terms.html">이용약관</a></nav></div></header>
+<main>
+<h1>개인정보처리방침</h1>
+<p>PMOS-X Auction이 Google 계정 연결 과정에서 접근하는 정보와 그 사용 목적을 안내합니다.</p>
+<h2>접근하는 정보</h2>
+<p>운영자가 선택한 Google Drive 폴더의 이름, 식별자, 상위 폴더 식별자, 휴지통 상태 및 파일 추가 권한을 확인합니다. 앱에서 접근 가능한 경매 자료의 파일명, 식별자, 크기, 형식, 체크섬과 파일 본문을 읽습니다.</p>
+<h2>사용 목적과 범위</h2>
+<p><code>drive.file</code> 권한으로 선택한 저장 위치를 확인하고, 월별 자료의 중복을 점검하며, 파일을 업로드하고 다시 내려받아 무결성을 확인합니다. 사용자가 앱에 선택해 준 항목과 앱이 만든 항목에 대한 읽기와 쓰기가 가능한 권한입니다.</p>
+<h2>저장 및 처리</h2>
+<p>Google Cloud Run에서 처리하며 인증에 필요한 OAuth 갱신 토큰 등은 Google Cloud Secret Manager에 보관합니다. 경매 통계 파일은 Google Cloud Storage와 Google Drive에 보관하고, 통계 및 원본 대조용 파일 식별자와 해시값은 Neon 데이터베이스에 기록합니다. 인증정보를 공개 페이지에 게시하지 않습니다.</p>
+<h2>정보 제공 및 제한</h2>
+<p>위 기능을 제공하는 데 필요한 범위에서 Google과 Neon의 서비스를 사용합니다. Google 사용자 데이터를 판매하거나 광고 또는 범용 인공지능 모델 학습에 사용하지 않습니다. Google API에서 받은 정보의 사용과 다른 앱으로의 전송은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+<h2>보관 기간과 삭제</h2>
+<p>연결을 유지하는 동안 인증정보를 보관하며, 연결을 종료하면 운영자가 저장된 인증정보를 삭제합니다. 연구 자료와 대조 기록은 연구 및 검증에 필요한 기간 동안 보관하고 목적이 끝나면 삭제합니다. <a href="https://myaccount.google.com/connections">Google 계정 연결 관리</a>에서 접근을 철회할 수 있습니다. 철회해도 이미 저장한 파일과 기록은 자동 삭제되지 않습니다. 별도 삭제 요청은 아래 이메일로 받습니다.</p>
+<h2>공개 페이지 방문</h2>
+<p>이 페이지는 GitHub Pages에서 호스팅됩니다. 앱은 이 페이지에서 로그인 정보나 경매 자료를 수집하지 않습니다. 호스팅 과정의 접속 기록에는 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>이 적용됩니다.</p>
+</main>
+<footer>PMOS-X Auction · 2026년 12월 18일<br>운영자 문의 · <a href="mailto:taejun.kim215@gmail.com">taejun.kim215@gmail.com</a></footer>
+</body>
+</html>
